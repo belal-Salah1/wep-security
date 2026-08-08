@@ -3,7 +3,7 @@ import { readFile } from 'fs/promises';
 
 import db from './database.js';
 
-const app = createServer({ cookies: false });
+const app = createServer({ cookies: true });
 
 app.get('/', (req, res) => {
   if (!req.cookies) res.send('Cookies are disabled.');
