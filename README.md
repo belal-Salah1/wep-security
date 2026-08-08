@@ -27,3 +27,4 @@ If you'd like to clean out all of the databases, you can run the `clean` script.
 ```sh
 npm run clean
 ```
+# wep-security
